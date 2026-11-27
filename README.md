@@ -1,1 +1,0 @@
-# simple-calculater_c
